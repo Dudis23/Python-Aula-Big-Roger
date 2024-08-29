@@ -28,4 +28,18 @@ else:
 
     else:
         print(f"bem vindo {usuario_tent}")
+        print("esse sistema é a base de linhas de codigo, digite help para mais informações ")
+
+        comando = input("digite um comando")
+
+        comando1 = "help"
+        comando2 = "calc"
+        comando3 = "word"
+
+
+
+        while comando
+
+
+
 
