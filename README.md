@@ -1,1 +1,1 @@
-- Aqui eu adicionarei os arquivos .Py que tive durante as aulas com o professor Rogerio (A.K.A Big Roger)
+- Aqui eu adicionarei os arquivos .Py que tive durante as aulas com o professor Rogério Santos (A.K.A Big Roger)
