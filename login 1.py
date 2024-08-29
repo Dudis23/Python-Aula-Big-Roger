@@ -27,5 +27,5 @@ else:
         numero_de_tent2 += 1
 
     else:
-        print("bem vindo")
+        print(f"bem vindo {usuario_tent}")
 
